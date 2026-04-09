@@ -1,4 +1,4 @@
-let spark = [];
+let spark = []; // Tablet edit 0409 1953
 let numSparks = 2000;
 
 function setup() {
